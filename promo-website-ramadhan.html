@@ -1,0 +1,1278 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Promo Website Ramadhan - Mulai Rp 250.000. Dapatkan website profesional untuk bisnis online, portfolio, company profile, atau toko online Anda.">
+  <meta name="keywords" content="promo website, website murah, website ramadhan, jasa website, domain murah">
+  <meta name="author" content="Promo Website Ramadhan">
+  <title>Promo Website Ramadhan – Mulai Rp 250.000</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <style>
+    /* ===== CSS Variables ===== */
+    :root {
+      --background: #0a0a0a;
+      --foreground: #fafafa;
+      --card: #111111;
+      --card-hover: #1a1a1a;
+      --gold: #D4AF37;
+      --gold-light: #FFD700;
+      --gold-dark: #B8960C;
+      --ramadan-green: #064E3B;
+      --border: rgba(212, 175, 55, 0.2);
+    }
+
+    /* ===== Reset & Base ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--background);
+      color: var(--foreground);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ===== Scrollbar ===== */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: var(--background);
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(to bottom, var(--gold), var(--gold-dark));
+      border-radius: 4px;
+    }
+
+    /* ===== Typography ===== */
+    .gradient-text {
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 50%, var(--gold) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* ===== Animations ===== */
+    @keyframes pulse-gold {
+      0%, 100% {
+        box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4);
+      }
+      50% {
+        box-shadow: 0 0 0 15px rgba(212, 175, 55, 0);
+      }
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+
+    @keyframes glow {
+      0%, 100% { opacity: 0.5; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.2); }
+    }
+
+    @keyframes reveal {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes reveal-scale {
+      from {
+        opacity: 0;
+        transform: scale(0.9);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-scale {
+      opacity: 0;
+      transform: scale(0.9);
+      transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .reveal-scale.active {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    /* ===== Layout ===== */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    section {
+      position: relative;
+    }
+
+    /* ===== Buttons ===== */
+    .whatsapp-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 16px 32px;
+      background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+      color: white;
+      font-weight: 600;
+      font-size: 1.1rem;
+      border-radius: 50px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      animation: pulse-gold 2s infinite;
+    }
+
+    .whatsapp-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 40px rgba(37, 211, 102, 0.4);
+    }
+
+    .gold-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 24px;
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+      color: #000;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border-radius: 12px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+    }
+
+    .gold-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(212, 175, 55, 0.4);
+    }
+
+    /* ===== Hero Section ===== */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      background: 
+        radial-gradient(ellipse at 20% 50%, rgba(212, 175, 55, 0.05) 0%, transparent 50%),
+        radial-gradient(ellipse at 80% 50%, rgba(6, 78, 59, 0.1) 0%, transparent 50%),
+        var(--background);
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-image: 
+        radial-gradient(circle at 20% 30%, rgba(212, 175, 55, 0.03) 2px, transparent 2px),
+        radial-gradient(circle at 80% 70%, rgba(212, 175, 55, 0.03) 2px, transparent 2px);
+      background-size: 100px 100px;
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 10;
+      padding: 40px 20px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border-radius: 50px;
+      background: linear-gradient(to right, rgba(212, 175, 55, 0.2), rgba(6, 78, 59, 0.2));
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      margin-bottom: 24px;
+      font-size: 0.9rem;
+      color: var(--gold-light);
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 24px;
+    }
+
+    .hero p {
+      font-size: clamp(1rem, 2vw, 1.25rem);
+      color: #9ca3af;
+      max-width: 700px;
+      margin: 0 auto 40px;
+      line-height: 1.8;
+    }
+
+    .hero p span {
+      color: var(--gold-light);
+    }
+
+    .trust-indicators {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 24px;
+      margin-top: 48px;
+      color: #9ca3af;
+      font-size: 0.95rem;
+    }
+
+    .trust-indicators div {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .trust-indicators svg {
+      color: #22c55e;
+    }
+
+    .floating-star {
+      position: absolute;
+      animation: float 3s ease-in-out infinite;
+      color: var(--gold);
+      opacity: 0.5;
+    }
+
+    .scroll-indicator {
+      position: absolute;
+      bottom: 32px;
+      left: 50%;
+      transform: translateX(-50%);
+      animation: bounce 2s infinite;
+    }
+
+    .scroll-indicator div {
+      width: 24px;
+      height: 40px;
+      border-radius: 12px;
+      border: 2px solid rgba(212, 175, 55, 0.5);
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding-top: 8px;
+    }
+
+    .scroll-indicator div div {
+      width: 4px;
+      height: 12px;
+      background: var(--gold);
+      border-radius: 2px;
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50% { transform: translateX(-50%) translateY(10px); }
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+
+    /* ===== Section Divider ===== */
+    .section-divider {
+      width: 100%;
+      max-width: 800px;
+      margin: 0 auto;
+      height: 1px;
+      background: linear-gradient(to right, transparent, var(--border), transparent);
+    }
+
+    /* ===== Domain Section ===== */
+    .domain-section {
+      padding: 100px 0;
+      background: linear-gradient(to bottom, var(--background), rgba(17, 17, 17, 0.5), var(--background));
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .section-badge {
+      display: inline-block;
+      padding: 4px 16px;
+      border-radius: 50px;
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      color: var(--gold);
+      font-size: 0.85rem;
+      font-weight: 500;
+      margin-bottom: 16px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.75rem, 4vw, 2.5rem);
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .section-header p {
+      color: #9ca3af;
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .domain-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .domain-card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 32px 24px;
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      transition: all 0.3s ease;
+    }
+
+    .domain-card:hover {
+      background: var(--card-hover);
+      border-color: var(--border);
+      transform: translateY(-5px);
+    }
+
+    .domain-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+      margin: 0 auto 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.3s ease;
+    }
+
+    .domain-card:hover .domain-icon {
+      transform: scale(1.1);
+    }
+
+    .domain-icon-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--card);
+    }
+
+    .domain-icon svg {
+      width: 32px;
+      height: 32px;
+      color: var(--gold);
+    }
+
+    .domain-card h3 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+
+    .domain-card p {
+      color: #9ca3af;
+      margin-bottom: 24px;
+      font-size: 0.95rem;
+    }
+
+    /* ===== Features Section ===== */
+    .features-section {
+      padding: 100px 0;
+      background: linear-gradient(to bottom, var(--background), rgba(6, 78, 59, 0.05), var(--background));
+      position: relative;
+    }
+
+    .features-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-image: 
+        radial-gradient(circle at 30% 20%, rgba(212, 175, 55, 0.02) 2px, transparent 2px),
+        radial-gradient(circle at 70% 80%, rgba(212, 175, 55, 0.02) 2px, transparent 2px);
+      background-size: 80px 80px;
+      pointer-events: none;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+      margin-bottom: 60px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .feature-card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 24px;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      transition: all 0.3s ease;
+    }
+
+    .feature-card:hover {
+      border-color: var(--border);
+    }
+
+    .feature-card .feature-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.2), rgba(6, 78, 59, 0.2));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      transition: transform 0.3s ease;
+    }
+
+    .feature-card:hover .feature-icon {
+      transform: scale(1.1);
+    }
+
+    .feature-card .feature-icon svg {
+      width: 28px;
+      height: 28px;
+      color: var(--gold);
+    }
+
+    .feature-card h3 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: white;
+      margin-bottom: 8px;
+    }
+
+    .feature-card p {
+      color: #9ca3af;
+      font-size: 0.95rem;
+    }
+
+    /* ===== Social Media Card ===== */
+    .social-card {
+      background: var(--card);
+      border-radius: 24px;
+      padding: 48px;
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      position: relative;
+      z-index: 1;
+    }
+
+    .social-card h3 {
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .social-card > p {
+      color: #9ca3af;
+      margin-bottom: 32px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .social-platforms {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    .social-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 20px;
+      border-radius: 50px;
+      border: 1px solid rgba(212, 175, 55, 0.2);
+      transition: all 0.3s ease;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .social-item:hover {
+      border-color: rgba(212, 175, 55, 0.5);
+      background: rgba(212, 175, 55, 0.05);
+      transform: translateY(-2px);
+    }
+
+    .social-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.3s ease;
+    }
+
+    .social-item:hover .social-icon {
+      transform: scale(1.1);
+    }
+
+    .social-icon svg {
+      width: 18px;
+      height: 18px;
+      color: white;
+    }
+
+    .social-item span {
+      font-weight: 500;
+      color: white;
+      transition: color 0.3s ease;
+    }
+
+    .social-item:hover span {
+      color: var(--gold);
+    }
+
+    .contact-info {
+      margin-top: 40px;
+      padding-top: 32px;
+      border-top: 1px solid rgba(212, 175, 55, 0.1);
+    }
+
+    .contact-info p {
+      color: #9ca3af;
+      margin-bottom: 8px;
+    }
+
+    .contact-info a {
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .contact-info a:hover {
+      opacity: 0.8;
+    }
+
+    /* ===== Final CTA Section ===== */
+    .final-cta {
+      padding: 100px 0;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(to top, rgba(212, 175, 55, 0.05), transparent, transparent);
+    }
+
+    .final-cta::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(212, 175, 55, 0.1), transparent 70%);
+      pointer-events: none;
+    }
+
+    .final-cta-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .stars-decoration {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 32px;
+    }
+
+    .stars-decoration svg {
+      color: var(--gold);
+    }
+
+    .final-cta h2 {
+      font-size: clamp(1.75rem, 4vw, 3rem);
+      font-weight: 700;
+      line-height: 1.3;
+      margin-bottom: 24px;
+    }
+
+    .final-cta > div > p {
+      color: #9ca3af;
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: 0 auto 40px;
+    }
+
+    .final-cta > div > p span {
+      color: var(--gold-light);
+    }
+
+    .urgency-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 24px;
+      border-radius: 50px;
+      background: rgba(239, 68, 68, 0.1);
+      border: 1px solid rgba(239, 68, 68, 0.3);
+      margin-top: 40px;
+    }
+
+    .urgency-badge div {
+      width: 8px;
+      height: 8px;
+      background: #ef4444;
+      border-radius: 50%;
+      animation: pulse 1s infinite;
+    }
+
+    .urgency-badge span {
+      color: #f87171;
+      font-weight: 500;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      padding: 32px 0;
+      border-top: 1px solid rgba(212, 175, 55, 0.1);
+      text-align: center;
+    }
+
+    footer p {
+      color: #6b7280;
+      font-size: 0.875rem;
+    }
+
+    footer p:last-child {
+      color: #4b5563;
+      font-size: 0.75rem;
+      margin-top: 8px;
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+
+      .trust-indicators {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .domain-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .features-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .social-card {
+        padding: 32px 20px;
+      }
+
+      .social-platforms {
+        gap: 12px;
+      }
+
+      .social-item {
+        padding: 8px 16px;
+      }
+
+      .whatsapp-btn {
+        padding: 14px 28px;
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- ===== Hero Section ===== -->
+  <section class="hero">
+    <!-- Floating Stars -->
+    <svg class="floating-star" style="top: 15%; left: 20%; width: 24px; height: 24px; animation-delay: 0s;" viewBox="0 0 24 24" fill="currentColor">
+      <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+    </svg>
+    <svg class="floating-star" style="top: 25%; right: 25%; width: 16px; height: 16px; animation-delay: 1s;" viewBox="0 0 24 24" fill="currentColor">
+      <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+    </svg>
+    <svg class="floating-star" style="bottom: 30%; left: 30%; width: 20px; height: 20px; animation-delay: 2s;" viewBox="0 0 24 24" fill="currentColor">
+      <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+    </svg>
+
+    <div class="hero-content">
+      <div class="reveal">
+        <!-- Badge -->
+        <div class="hero-badge">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 3l1.912 5.813L20 10l-5.088 1.187L13 17l-1.912-5.813L6 10l5.088-1.187L12 3z"/>
+          </svg>
+          <span>Promo Spesial Ramadhan</span>
+        </div>
+        
+        <!-- Headline -->
+        <h1>
+          <span style="color: white;">Promo Website </span>
+          <span class="gradient-text">Ramadhan</span>
+          <br>
+          <span style="color: white;">– Mulai </span>
+          <span class="gradient-text">Rp 250.000</span>
+        </h1>
+        
+        <!-- Subheadline -->
+        <p>
+          Get a professional website for your online business, portfolio, company profile, or online store — 
+          <span>complete with your preferred domain extension.</span>
+        </p>
+        
+        <!-- CTA Button -->
+        <a href="https://wa.me/6288210847634" target="_blank" rel="noopener noreferrer" class="whatsapp-btn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+          Chat via WhatsApp Now
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+            <polyline points="15 3 21 3 21 9"/>
+            <line x1="10" y1="14" x2="21" y2="3"/>
+          </svg>
+        </a>
+        
+        <!-- Trust Indicators -->
+        <div class="trust-indicators">
+          <div>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+              <polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+            <span>Fast Delivery</span>
+          </div>
+          <div>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+              <polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+            <span>Professional Design</span>
+          </div>
+          <div>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+              <polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+            <span>24/7 Support</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+      <div>
+        <div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Divider -->
+  <div class="section-divider"></div>
+
+  <!-- ===== Domain Section ===== -->
+  <section class="domain-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge reveal">Pilihan Domain</span>
+        <h2 class="reveal">
+          <span style="color: white;">Choose Your </span>
+          <span class="gradient-text">Perfect Domain</span>
+        </h2>
+        <p class="reveal">Pilih ekstensi domain yang sesuai dengan kebutuhan bisnis Anda</p>
+      </div>
+
+      <div class="domain-grid">
+        <!-- .online -->
+        <div class="domain-card reveal-scale">
+          <div class="domain-icon" style="background: linear-gradient(135deg, #3b82f6, #06b6d4);">
+            <div class="domain-icon-inner">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="2" y1="12" x2="22" y2="12"/>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </div>
+          </div>
+          <h3>.online</h3>
+          <p>Suitable for online business & portfolio</p>
+          <a href="https://wa.me/6288210847634?text=Halo,%20saya%20tertarik%20dengan%20promo%20website%20Ramadhan%20-%20Domain%20.online" target="_blank" rel="noopener noreferrer" class="gold-btn">
+            Order This Domain
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+              <polyline points="15 3 21 3 21 9"/>
+              <line x1="10" y1="14" x2="21" y2="3"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- .site -->
+        <div class="domain-card reveal-scale">
+          <div class="domain-icon" style="background: linear-gradient(135deg, #a855f7, #ec4899);">
+            <div class="domain-icon-inner">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 21h18"/>
+                <path d="M5 21V7l8-4v18"/>
+                <path d="M19 21V11l-6-4"/>
+                <path d="M9 9v.01"/>
+                <path d="M9 12v.01"/>
+                <path d="M9 15v.01"/>
+                <path d="M9 18v.01"/>
+              </svg>
+            </div>
+          </div>
+          <h3>.site</h3>
+          <p>Ideal for company profile website</p>
+          <a href="https://wa.me/6288210847634?text=Halo,%20saya%20tertarik%20dengan%20promo%20website%20Ramadhan%20-%20Domain%20.site" target="_blank" rel="noopener noreferrer" class="gold-btn">
+            Order This Domain
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+              <polyline points="15 3 21 3 21 9"/>
+              <line x1="10" y1="14" x2="21" y2="3"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- .store -->
+        <div class="domain-card reveal-scale">
+          <div class="domain-icon" style="background: linear-gradient(135deg, #22c55e, #10b981);">
+            <div class="domain-icon-inner">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="9" cy="21" r="1"/>
+                <circle cx="20" cy="21" r="1"/>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+              </svg>
+            </div>
+          </div>
+          <h3>.store</h3>
+          <p>Perfect for online shop & e-commerce</p>
+          <a href="https://wa.me/6288210847634?text=Halo,%20saya%20tertarik%20dengan%20promo%20website%20Ramadhan%20-%20Domain%20.store" target="_blank" rel="noopener noreferrer" class="gold-btn">
+            Order This Domain
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+              <polyline points="15 3 21 3 21 9"/>
+              <line x1="10" y1="14" x2="21" y2="3"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- .my.id -->
+        <div class="domain-card reveal-scale">
+          <div class="domain-icon" style="background: linear-gradient(135deg, #ef4444, #f97316);">
+            <div class="domain-icon-inner">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="2" y1="12" x2="22" y2="12"/>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </div>
+          </div>
+          <h3>.my.id</h3>
+          <p>Indonesian domain, trusted & popular</p>
+          <a href="https://wa.me/6288210847634?text=Halo,%20saya%20tertarik%20dengan%20promo%20website%20Ramadhan%20-%20Domain%20.my.id" target="_blank" rel="noopener noreferrer" class="gold-btn">
+            Order This Domain
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+              <polyline points="15 3 21 3 21 9"/>
+              <line x1="10" y1="14" x2="21" y2="3"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- .cloud -->
+        <div class="domain-card reveal-scale">
+          <div class="domain-icon" style="background: linear-gradient(135deg, #0ea5e9, #3b82f6);">
+            <div class="domain-icon-inner">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/>
+              </svg>
+            </div>
+          </div>
+          <h3>.cloud</h3>
+          <p>Modern & tech-savvy</p>
+          <a href="https://wa.me/6288210847634?text=Halo,%20saya%20tertarik%20dengan%20promo%20website%20Ramadhan%20-%20Domain%20.cloud" target="_blank" rel="noopener noreferrer" class="gold-btn">
+            Order This Domain
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+              <polyline points="15 3 21 3 21 9"/>
+              <line x1="10" y1="14" x2="21" y2="3"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- .asia -->
+        <div class="domain-card reveal-scale">
+          <div class="domain-icon" style="background: linear-gradient(135deg, #f59e0b, #eab308);">
+            <div class="domain-icon-inner">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="2" y1="12" x2="22" y2="12"/>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </div>
+          </div>
+          <h3>.asia</h3>
+          <p>Reach the Asian market</p>
+          <a href="https://wa.me/6288210847634?text=Halo,%20saya%20tertarik%20dengan%20promo%20website%20Ramadhan%20-%20Domain%20.asia" target="_blank" rel="noopener noreferrer" class="gold-btn">
+            Order This Domain
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+              <polyline points="15 3 21 3 21 9"/>
+              <line x1="10" y1="14" x2="21" y2="3"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- .click -->
+        <div class="domain-card reveal-scale">
+          <div class="domain-icon" style="background: linear-gradient(135deg, #f43f5e, #ec4899);">
+            <div class="domain-icon-inner">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5"/>
+              </svg>
+            </div>
+          </div>
+          <h3>.click</h3>
+          <p>Optimized for conversion & call-to-action</p>
+          <a href="https://wa.me/6288210847634?text=Halo,%20saya%20tertarik%20dengan%20promo%20website%20Ramadhan%20-%20Domain%20.click" target="_blank" rel="noopener noreferrer" class="gold-btn">
+            Order This Domain
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+              <polyline points="15 3 21 3 21 9"/>
+              <line x1="10" y1="14" x2="21" y2="3"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Divider -->
+  <div class="section-divider"></div>
+
+  <!-- ===== Features Section ===== -->
+  <section class="features-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge reveal">Keunggulan</span>
+        <h2 class="reveal">
+          <span style="color: white;">Ramadan </span>
+          <span class="gradient-text">Promo Features</span>
+        </h2>
+        <p class="reveal">Semua yang Anda butuhkan untuk memulai bisnis online</p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="feature-card reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 3l1.912 5.813L20 10l-5.088 1.187L13 17l-1.912-5.813L6 10l5.088-1.187L12 3z"/>
+            </svg>
+          </div>
+          <h3>Mulai Rp 250.000</h3>
+          <p>Harga terjangkau untuk semua kalangan</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-card reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="2" y1="12" x2="22" y2="12"/>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+          </div>
+          <h3>Domain Termasuk</h3>
+          <p>Gratis domain pilihan Anda</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-card reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+              <line x1="12" y1="18" x2="12.01" y2="18"/>
+            </svg>
+          </div>
+          <h3>Responsive Design</h3>
+          <p>Tampilan sempurna di semua perangkat</p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="feature-card reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="13.5" cy="6.5" r="2.5"/>
+              <path d="M17 18h4v-1a6 6 0 0 0-5-5.9"/>
+              <path d="M10 20v-1a6 6 0 0 0-6-6H2"/>
+              <path d="M10 4a4 4 0 1 0 0 8"/>
+            </svg>
+          </div>
+          <h3>Desain Profesional</h3>
+          <p>Modern dan elegan</p>
+        </div>
+
+        <!-- Feature 5 -->
+        <div class="feature-card reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="18" cy="5" r="3"/>
+              <circle cx="6" cy="12" r="3"/>
+              <circle cx="18" cy="19" r="3"/>
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+            </svg>
+          </div>
+          <h3>Integrasi Sosial Media</h3>
+          <p>WhatsApp, TikTok, Instagram & lainnya</p>
+        </div>
+
+        <!-- Feature 6 -->
+        <div class="feature-card reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+          </div>
+          <h3>Kontak Langsung</h3>
+          <p>088210847634</p>
+        </div>
+      </div>
+
+      <!-- Social Media Card -->
+      <div class="social-card reveal">
+        <h3>Integrated Social Media & Marketplace</h3>
+        <p>Website Anda akan terintegrasi dengan platform sosial media dan marketplace populer</p>
+        
+        <div class="social-platforms">
+          <!-- WhatsApp -->
+          <a href="https://wa.me/6288210847634" target="_blank" rel="noopener noreferrer" class="social-item">
+            <div class="social-icon" style="background: #25D366;">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+            </div>
+            <span>WhatsApp</span>
+          </a>
+
+          <!-- TikTok -->
+          <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" class="social-item">
+            <div class="social-icon" style="background: #000000;">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1-.1z"/>
+              </svg>
+            </div>
+            <span>TikTok</span>
+          </a>
+
+          <!-- YouTube -->
+          <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="social-item">
+            <div class="social-icon" style="background: #FF0000;">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+            </div>
+            <span>YouTube</span>
+          </a>
+
+          <!-- Instagram -->
+          <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="social-item">
+            <div class="social-icon" style="background: #E4405F;">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+              </svg>
+            </div>
+            <span>Instagram</span>
+          </a>
+
+          <!-- Shopee -->
+          <a href="https://shopee.co.id" target="_blank" rel="noopener noreferrer" class="social-item">
+            <div class="social-icon" style="background: #EE4D2D;">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 4.5c1.657 0 3 1.343 3 3v1.5h2.25c.414 0 .75.336.75.75v9c0 .414-.336.75-.75.75H6.75c-.414 0-.75-.336-.75-.75v-9c0-.414.336-.75.75-.75H9V7.5c0-1.657 1.343-3 3-3zm0 1.5c-.828 0-1.5.672-1.5 1.5v1.5h3V7.5c0-.828-.672-1.5-1.5-1.5zm-3.75 6v1.5h7.5v-1.5h-7.5zm0 3v1.5h7.5v-1.5h-7.5z"/>
+              </svg>
+            </div>
+            <span>Shopee</span>
+          </a>
+
+          <!-- Alibaba -->
+          <a href="https://www.alibaba.com" target="_blank" rel="noopener noreferrer" class="social-item">
+            <div class="social-icon" style="background: #FF6A00;">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm-1.5 6h3v2.25h-3V6zm-3 3h9v1.5h-9V9zm-1.5 3h12v1.5H6V12zm1.5 3h9v1.5h-9V15zm3 2.25h3V21h-3v-3.75z"/>
+              </svg>
+            </div>
+            <span>Alibaba</span>
+          </a>
+
+          <!-- Tokopedia -->
+          <a href="https://www.tokopedia.com" target="_blank" rel="noopener noreferrer" class="social-item">
+            <div class="social-icon" style="background: #42B549;">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+              </svg>
+            </div>
+            <span>Tokopedia</span>
+          </a>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+          <p>Direct WhatsApp Contact</p>
+          <a href="https://wa.me/6288210847634" target="_blank" rel="noopener noreferrer" class="gradient-text">
+            088210847634
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Divider -->
+  <div class="section-divider"></div>
+
+  <!-- ===== Final CTA Section ===== -->
+  <section class="final-cta">
+    <div class="final-cta-content container">
+      <div class="reveal">
+        <!-- Stars Decoration -->
+        <div class="stars-decoration">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+          </svg>
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+          </svg>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+          </svg>
+        </div>
+
+        <!-- Headline -->
+        <h2>
+          <span style="color: white;">Secure Your Website Today</span>
+          <br>
+          <span class="gradient-text">Limited Ramadan Offer!</span>
+        </h2>
+
+        <!-- Subheadline -->
+        <p>
+          Jangan lewatkan kesempatan mendapatkan website profesional dengan harga spesial Ramadhan. 
+          <span>Penawaran terbatas!</span>
+        </p>
+
+        <!-- CTA Button -->
+        <a href="https://wa.me/6288210847634?text=Halo,%20saya%20tertarik%20dengan%20promo%20website%20Ramadhan" target="_blank" rel="noopener noreferrer" class="whatsapp-btn" style="padding: 20px 40px; font-size: 1.25rem;">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+          Hubungi Sekarang via WhatsApp
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+            <polyline points="15 3 21 3 21 9"/>
+            <line x1="10" y1="14" x2="21" y2="3"/>
+          </svg>
+        </a>
+
+        <!-- Urgency Badge -->
+        <div class="urgency-badge">
+          <div></div>
+          <span>Penawaran Terbatas!</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <div class="container">
+      <p>© 2025 Promo Website Ramadhan. All rights reserved.</p>
+      <p>Powered by Professional Web Development</p>
+    </div>
+  </footer>
+
+  <!-- ===== JavaScript for Scroll Reveal ===== -->
+  <script>
+    // Intersection Observer for scroll reveal animations
+    document.addEventListener('DOMContentLoaded', function() {
+      const observerOptions = {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.1
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+          }
+        });
+      }, observerOptions);
+
+      // Observe all reveal elements
+      const revealElements = document.querySelectorAll('.reveal, .reveal-scale');
+      revealElements.forEach((el) => observer.observe(el));
+    });
+  </script>
+</body>
+</html>
